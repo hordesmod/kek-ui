@@ -3,23 +3,23 @@
   "owner": "hordesmod",
   "repo": "kek-ui",
   "visibility": "public",
-  "generatedAt": "2026-12-31T10:23:30.041Z",
+  "generatedAt": "2027-01-01T10:48:39.815Z",
   "stats": {
-    "total": 82044,
-    "day": 59,
-    "week": 349,
-    "month": 1635
+    "total": 82098,
+    "day": 54,
+    "week": 364,
+    "month": 1614
   },
   "partial": {
     "day": false,
     "week": false,
-    "month": false
+    "month": true
   },
   "snapshots": {
     "windowDays": 365,
-    "count": 296,
+    "count": 297,
     "firstDate": "2026-03-10",
-    "lastDate": "2026-12-31",
+    "lastDate": "2027-01-01",
     "series": {
       "2026-03-10": 62338,
       "2026-03-11": 62407,
@@ -316,7 +316,8 @@
       "2026-12-28": 81889,
       "2026-12-29": 81937,
       "2026-12-30": 81985,
-      "2026-12-31": 82044
+      "2026-12-31": 82044,
+      "2027-01-01": 82098
     }
   },
   "profile": {
